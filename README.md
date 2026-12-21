@@ -119,3 +119,7 @@ The script calculates how much power the solar array *could* provide versus how 
 4.  **Potential Current:** Converts the available Watts into potential charging Amps at the current battery voltage.
 5.  **Hardware Clamping:** If the potential current exceeds the Schneider MPPT limit (`CONTROLLER_MAX_CHG_A` = 60A), the calculation is capped at 60A.
 6.  **Final Estimate:** The script divides the missing Amp-hours (Capacity - Current Ah) by this clamped current to determine hours remaining.
+
+## License
+
+Original project material is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE), identifier `LicenseRef-MITNC-1.0`. Third-party material remains subject to its original license and attribution notices. This change does not revoke permissions granted for previously released versions.
